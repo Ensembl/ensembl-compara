@@ -217,7 +217,7 @@ elsif ($division eq 'protists' ) {
     $taxon_2                  = 36329;#plasmodium_falciparum
     $taxon_3                  = 4781;#plasmopara_halstedii_gca_900000015
 
-    $gene_symbol              = 'LMJF_27_0290';
+    $gene_symbol              = 'ACP';
     $homology_type            = 'orthologues';
     $homology_method_link     = 'ENSEMBL_ORTHOLOGUES';
 
